@@ -1,0 +1,6 @@
+{
+  "name": "C Memory & Pointers Guide",
+  "description": "An interactive visual guide and simulator for understanding pointers and memory allocation in C.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
